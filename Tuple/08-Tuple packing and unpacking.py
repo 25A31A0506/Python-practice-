@@ -1,0 +1,16 @@
+#Tuple packing and unpacking.
+student=()
+name=input("Enter name:")
+student+=(name,)
+age=int(input("Enter age:"))
+student+=(age,)
+section=input("Enter section:")
+student+=(section,)
+marks=float(input("Enter marks:"))
+student+=(marks,)
+print("packing tuple:",student)
+name,age,section,marks=student
+print("name--->",name)
+print("age--->",age)
+print("section--->",section)
+print("marks--->",marks)
